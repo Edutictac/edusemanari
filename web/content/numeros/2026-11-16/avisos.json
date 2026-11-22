@@ -1,0 +1,112 @@
+{
+  "general": {
+    "es": {
+      "intro": "Esta edición reúne avisos y recursos compartidos en las comunidades docentes del 15 al 21 de noviembre.",
+      "puntos": [
+        "Microsoft 365 dejará de verificar por SMS y llamadas en febrero de 2027: qué cambia y cómo pasar a una aplicación de autenticación.",
+        "La dotación de Robótica 4.0 llega con ritmos dispares y la visita del asesor condiciona la puesta en marcha; Innovamat sigue sin autorización.",
+        "EduHoot Stage abre sus novedades, Robòtica²⁰⁰ comparte actividades y simulador, y llx-external-routing enruta dominios por otra wifi."
+      ]
+    },
+    "va": {
+      "intro": "Esta edició reunix avisos i recursos compartits en les comunitats docents del 15 al 21 de novembre.",
+      "puntos": [
+        "Microsoft 365 deixarà de verificar per SMS i telefonades al febrer de 2027: què canvia i com passar a una aplicació d'autenticació.",
+        "La dotació de Robòtica 4.0 arriba amb ritmes dispars i la visita de l'assessor condiciona la posada en marxa; Innovamat continua sense autorització.",
+        "EduHoot Stage obri les seues novetats, Robòtica²⁰⁰ comparteix activitats i simulador, i llx-external-routing encamina dominis per una altra wifi."
+      ]
+    }
+  },
+  "grupos": {
+    "edutictac": {
+      "es": {
+        "intro": "En este número, novedades de EduTicTac, robótica y debates del aula.",
+        "puntos": [
+          "EduHoot Stage abre un entorno de pruebas con importación de cuestionarios de Moodle, nombres aleatorios y control de la partida.",
+          "La dotación de Robótica 4.0 llega con ritmos dispares y la puesta en marcha depende de la visita del asesor; Innovamat sigue sin autorización.",
+          "Robòtica²⁰⁰ comparte actividades y un simulador para seis robots, y el debate sobre el modelo de aula de LliureX suma una herramienta de enrutado selectivo."
+        ]
+      },
+      "va": {
+        "intro": "En este número, novetats d'EduTicTac, robòtica i debats de l'aula.",
+        "puntos": [
+          "EduHoot Stage obri un entorn de proves amb importació de qüestionaris de Moodle, noms aleatoris i control de la partida.",
+          "La dotació de Robòtica 4.0 arriba amb ritmes dispars i la posada en marxa depén de la visita de l'assessor; Innovamat continua sense autorització.",
+          "Robòtica²⁰⁰ comparteix activitats i un simulador per a sis robots, i el debat sobre el model d'aula de LliureX suma una ferramenta d'encaminament selectiu."
+        ]
+      }
+    },
+    "portaledu": {
+      "es": {
+        "intro": "En este número, servicios digitales y recursos para los centros.",
+        "puntos": [
+          "Microsoft 365 dejará de verificar por SMS y llamadas en febrero de 2027. Repasamos qué cambia y cómo configurar una aplicación de autenticación.",
+          "La dotación de Robótica 4.0 llega a los centros con ritmos distintos y la visita del asesor condiciona la puesta en marcha.",
+          "EduHoot Stage permite probar las novedades del aula y Robòtica²⁰⁰ reúne actividades y un simulador para Infantil y Primaria."
+        ]
+      },
+      "va": {
+        "intro": "En este número, servicis digitals i recursos per als centres.",
+        "puntos": [
+          "Microsoft 365 deixarà de verificar per SMS i telefonades al febrer de 2027. Repassem què canvia i com configurar una aplicació d'autenticació.",
+          "La dotació de Robòtica 4.0 arriba als centres amb ritmes distints i la visita de l'assessor condiciona la posada en marxa.",
+          "EduHoot Stage permet provar les novetats de l'aula i Robòtica²⁰⁰ reunix activitats i un simulador per a Infantil i Primària."
+        ]
+      }
+    },
+    "aules": {
+      "es": {
+        "intro": "En este número, dudas de Aules y servicios que afectan al profesorado.",
+        "puntos": [
+          "Microsoft 365 dejará de verificar por SMS y llamadas en febrero de 2027: conviene configurar una aplicación de autenticación antes de esa fecha.",
+          "Una consulta del grupo pide ayuda porque Aules no le deja importar una rúbrica. De momento no consta respuesta ni causa confirmada.",
+          "La dotación de Robótica 4.0 llega con ritmos dispares y la visita del asesor condiciona la puesta en marcha; Innovamat sigue sin autorización."
+        ]
+      },
+      "va": {
+        "intro": "En este número, dubtes d'Aules i servicis que afecten el professorat.",
+        "puntos": [
+          "Microsoft 365 deixarà de verificar per SMS i telefonades al febrer de 2027: convé configurar una aplicació d'autenticació abans d'eixa data.",
+          "Una consulta del grup demana ajuda perquè Aules no li deixa importar una rúbrica. De moment no consta resposta ni causa confirmada.",
+          "La dotació de Robòtica 4.0 arriba amb ritmes dispars i la visita de l'assessor condiciona la posada en marxa; Innovamat continua sense autorització."
+        ]
+      }
+    },
+    "comunitat_lliurex": {
+      "es": {
+        "intro": "En este número, LliureX, herramientas de la comunidad y EduHoot.",
+        "puntos": [
+          "El debate sobre el cambio de modelo de aula en LliureX suma llx-external-routing, de Eduardo Millán, para enrutar dominios concretos por una wifi externa.",
+          "EduHoot Stage abre sus novedades y la comunidad recuerda que EduHoot es un fork de LlixHoot, con documentación en la wiki de LliureX.",
+          "Varios centros informan de cortes de Internet y problemas de DHCP en las aulas, sin una causa común confirmada."
+        ]
+      },
+      "va": {
+        "intro": "En este número, LliureX, ferramentes de la comunitat i EduHoot.",
+        "puntos": [
+          "El debat sobre el canvi de model d'aula en LliureX suma llx-external-routing, d'Eduardo Millán, per a encaminar dominis concrets per una wifi externa.",
+          "EduHoot Stage obri les seues novetats i la comunitat recorda que EduHoot és un fork de LlixHoot, amb documentació en la wiki de LliureX.",
+          "Diversos centres informen de talls d'Internet i problemes de DHCP en les aules, sense una causa comuna confirmada."
+        ]
+      }
+    },
+    "cv_tic": {
+      "es": {
+        "intro": "En este número, avisos de servicios digitales y novedades educativas.",
+        "puntos": [
+          "Microsoft 365 dejará de ofrecer la verificación en dos pasos por SMS y llamadas en febrero de 2027. La guía de Identitat Digital explica cómo cambiar de método.",
+          "EduHoot Stage abre un entorno de pruebas y la documentación de LlixHoot en la wiki de LliureX repasa usuarios, contraseñas, grupos y perfiles móviles.",
+          "El modelo de aula de LliureX centra el debate de la comunidad, con una herramienta para enrutar dominios concretos por una wifi externa."
+        ]
+      },
+      "va": {
+        "intro": "En este número, avisos de servicis digitals i novetats educatives.",
+        "puntos": [
+          "Microsoft 365 deixarà d'oferir la verificació en dos passos per SMS i telefonades al febrer de 2027. La guia d'Identitat Digital explica com canviar de mètode.",
+          "EduHoot Stage obri un entorn de proves i la documentació de LlixHoot en la wiki de LliureX repassa usuaris, contrasenyes, grups i perfils mòbils.",
+          "El model d'aula de LliureX centra el debat de la comunitat, amb una ferramenta per a encaminar dominis concrets per una wifi externa."
+        ]
+      }
+    }
+  }
+}
