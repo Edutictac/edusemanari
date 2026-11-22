@@ -1,0 +1,9 @@
+[Unit]
+Description=Prepara y presenta el borrador semanal de EduSetmanari
+After=network-online.target edusemanari-preview.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/github/Edutictac/edusemanari
+ExecStart=%h/github/Edutictac/edusemanari/scripts/draft-week.sh

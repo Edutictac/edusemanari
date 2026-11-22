@@ -8,3 +8,4 @@ exports/
 web/public/
 web/resources/
 web/.hugo_build.lock
+web/preview-public/

@@ -1,0 +1,14 @@
+[Unit]
+Description=Vista previa del borrador de EduSetmanari
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/github/Edutictac/edusemanari
+ExecStart=/usr/bin/python3 -m http.server 8123 --bind 0.0.0.0 --directory %h/github/Edutictac/edusemanari/web/preview-public
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

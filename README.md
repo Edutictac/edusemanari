@@ -59,6 +59,27 @@ escribe JSON a stdout, con texto, fecha, grupo y enlace al mensaje original.
 Para guardar el fichero, redirigirlo a una ruta privada; el contenido puede
 contener datos personales de la conversación.
 
+## Borrador semanal automático
+
+`scripts/draft-week.sh [--week AAAA-MM-DD] [--no-build] [--no-notify]`
+
+Los domingos a las 08:30 (hora local), `edusemanari-draft.timer` ejecuta un
+servicio que:
+
+1. crea el `_index.md` y `_index.va.md` del número con `draft: true` si todavía
+   no existen;
+2. exporta los mensajes de la semana a `exports/AAAA-MM-DD.json`, con permisos
+   600 en un directorio 700;
+3. compila la web con los borradores en `web/preview-public/` y genera Pagefind;
+4. reinicia `edusemanari-preview.service`, que sirve la vista previa en
+   `http://100.74.151.108:8123/`;
+5. envía al Telegram personal un resumen con el número de mensajes por grupo y
+   el enlace a la vista previa.
+
+No redacta el número: la selección y la redacción siguen siendo humanas. Si algo
+falla, el propio flujo intenta enviar un aviso de error. Para probarlo sin enviar
+nada: `scripts/draft-week.sh --week 2026-11-16 --no-notify`.
+
 ## Datos y límites
 
 - Solo se admiten mensajes de las fuentes configuradas. No se guarda el
