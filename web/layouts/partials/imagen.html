@@ -1,0 +1,12 @@
+{{- /* Imagen opcional de una pieza: front matter `imagen: {src, alt, pie, credito, ancho, alto}`.
+       Contexto: dict "pagina" (la pieza) y "modo" ("articulo" | "portada" | "tarjeta"). */ -}}
+{{- with .pagina.Params.imagen }}
+<figure class="pieza-imagen pieza-imagen--{{ $.modo }}">
+  {{- if ne $.modo "articulo" }}<a href="{{ $.pagina.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ end -}}
+  <img src="{{ .src | relURL }}" alt="{{ if eq $.modo "articulo" }}{{ .alt }}{{ end }}"{{ with .ancho }} width="{{ . }}"{{ end }}{{ with .alto }} height="{{ . }}"{{ end }} loading="lazy" decoding="async">
+  {{- if ne $.modo "articulo" }}</a>{{ end -}}
+  {{- if eq $.modo "articulo" }}{{ if or .pie .credito }}
+  <figcaption>{{ with .pie }}{{ . }}{{ end }}{{ with .credito }} <span class="pieza-imagen-credito">{{ . }}</span>{{ end }}</figcaption>
+  {{- end }}{{ end }}
+</figure>
+{{- end -}}

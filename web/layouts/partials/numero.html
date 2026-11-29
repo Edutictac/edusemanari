@@ -34,6 +34,7 @@
         {{ partial "antetitulo.html" . }}
         <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
         {{ with .Params.entradilla }}<p class="entradilla">{{ . }}</p>{{ end }}
+        {{ partial "imagen.html" (dict "pagina" . "modo" "portada") }}
         {{ with .Params.accion }}<p class="pieza-accion"><strong>{{ i18n "que_hacer" }}:</strong> {{ . }}</p>{{ else }}<div class="pieza-arranque"><p>{{ .Summary | plainify | htmlUnescape }}</p></div>{{ end }}
         <p class="pieza-meta">{{ i18n "lectura" (dict "Count" .ReadingTime) }}</p>
       </article>

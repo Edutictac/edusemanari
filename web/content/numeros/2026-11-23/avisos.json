@@ -1,0 +1,112 @@
+{
+  "general": {
+    "es": {
+      "intro": "Esta edición reúne avisos y debates de las comunidades docentes del 22 al 28 de noviembre.",
+      "puntos": [
+        "El SAI cierra la renovación de equipos de un centro que quería conservar su aula LliureX con servidor: solo se admite el modelo normalizado.",
+        "EduTicTac publica EduTicTac Prompt 1.0 y la versión 2 de EduHoot llega a producción.",
+        "El calificador competencial de Aules recoloca categorías al editar una tarea, y la comunidad comparte cómo jugar a Minecraft Education en Linux."
+      ]
+    },
+    "va": {
+      "intro": "Esta edició reunix avisos i debats de les comunitats docents del 22 al 28 de novembre.",
+      "puntos": [
+        "El SAI tanca la renovació d'equips d'un centre que volia conservar l'aula LliureX amb servidor: només s'admet el model normalitzat.",
+        "EduTicTac publica EduTicTac Prompt 1.0 i la versió 2 d'EduHoot arriba a producció.",
+        "El qualificador competencial d'Aules recol·loca categories en editar una tasca, i la comunitat comparteix com jugar a Minecraft Education en Linux."
+      ]
+    }
+  },
+  "grupos": {
+    "edutictac": {
+      "es": {
+        "intro": "En este número, novedades de EduTicTac y el debate sobre el aula LliureX.",
+        "puntos": [
+          "EduTicTac Prompt 1.0 ayuda a preparar prompts educativos para la IA que cada docente prefiera; la versión 2 de EduHoot ya está en producción.",
+          "El SAI cierra la renovación de equipos de un centro que quería conservar su aula con servidor, y la comunidad repasa qué se pierde.",
+          "mce-linux, de ray491 con fork de Eduardo Millán, lanza Minecraft Education en Linux; VoxeLibre, de Wuzzy, como alternativa libre."
+        ]
+      },
+      "va": {
+        "intro": "En este número, novetats d'EduTicTac i el debat sobre l'aula LliureX.",
+        "puntos": [
+          "EduTicTac Prompt 1.0 ajuda a preparar prompts educatius per a la IA que preferisca cada docent; la versió 2 d'EduHoot ja està en producció.",
+          "El SAI tanca la renovació d'equips d'un centre que volia conservar l'aula amb servidor, i la comunitat repassa què es perd.",
+          "mce-linux, de ray491 amb fork d'Eduardo Millán, llança Minecraft Education en Linux; VoxeLibre, de Wuzzy, com a alternativa lliure."
+        ]
+      }
+    },
+    "portaledu": {
+      "es": {
+        "intro": "En este número, servicios digitales y herramientas para los centros.",
+        "puntos": [
+          "Identitat Digital recuerda la licencia A3 de Microsoft 365 en secundaria: aplicaciones de escritorio, Asambleas de Teams, Bookings y Minecraft Education.",
+          "Un centro se queda sin renovar sus equipos por no adoptar el aula normalizada de LliureX.",
+          "EduTicTac Prompt 1.0 y EduHoot 2, herramientas libres de EduTicTac para el aula."
+        ]
+      },
+      "va": {
+        "intro": "En este número, servicis digitals i ferramentes per als centres.",
+        "puntos": [
+          "Identitat Digital recorda la llicència A3 de Microsoft 365 en secundària: aplicacions d'escriptori, Assemblees de Teams, Bookings i Minecraft Education.",
+          "Un centre es queda sense renovar els equips per no adoptar l'aula normalitzada de LliureX.",
+          "EduTicTac Prompt 1.0 i EduHoot 2, ferramentes lliures d'EduTicTac per a l'aula."
+        ]
+      }
+    },
+    "aules": {
+      "es": {
+        "intro": "En este número, dudas y problemas de Aules de la semana.",
+        "puntos": [
+          "El calificador competencial recoloca las categorías al editar los ajustes de una tarea: una explicación probable y un truco para detectarlo.",
+          "Respuestas rápidas: preguntas aleatorias «insuficientes», secciones de cuestionario y rúbricas.",
+          "EduHoot 2 ya está en producción e importa cuestionarios de Moodle en XML y GIFT."
+        ]
+      },
+      "va": {
+        "intro": "En este número, dubtes i problemes d'Aules de la setmana.",
+        "puntos": [
+          "El qualificador competencial recol·loca les categories en editar els ajustos d'una tasca: una explicació probable i un truc per a detectar-ho.",
+          "Respostes ràpides: preguntes aleatòries «insuficients», seccions de qüestionari i rúbriques.",
+          "EduHoot 2 ja està en producció i importa qüestionaris de Moodle en XML i GIFT."
+        ]
+      }
+    },
+    "comunitat_lliurex": {
+      "es": {
+        "intro": "En este número, el modelo de aula de LliureX y herramientas de la comunidad.",
+        "puntos": [
+          "El SAI cierra la renovación de equipos de un centro que quería conservar su aula con servidor; Epoptes parece funcionar en el modelo nuevo, llguard no.",
+          "mce-linux, de ray491 con fork de Eduardo Millán, ejecuta Minecraft Education en Linux con Waydroid.",
+          "Una pregunta abierta: alumnado con identidad acabada en número que no logra validarse en la wifi."
+        ]
+      },
+      "va": {
+        "intro": "En este número, el model d'aula de LliureX i ferramentes de la comunitat.",
+        "puntos": [
+          "El SAI tanca la renovació d'equips d'un centre que volia conservar l'aula amb servidor; Epoptes pareix que funciona en el model nou, llguard no.",
+          "mce-linux, de ray491 amb fork d'Eduardo Millán, executa Minecraft Education en Linux amb Waydroid.",
+          "Una pregunta oberta: alumnat amb identitat acabada en número que no aconseguix validar-se en la wifi."
+        ]
+      }
+    },
+    "cv_tic": {
+      "es": {
+        "intro": "En este número, avisos de servicios digitales y novedades educativas.",
+        "puntos": [
+          "Identitat Digital recuerda la licencia A3 de Microsoft 365 en secundaria.",
+          "El modelo de aula normalizado de LliureX se impone en la renovación de equipos: el caso de un centro.",
+          "EduTicTac Prompt 1.0 y EduHoot 2, novedades libres para el aula."
+        ]
+      },
+      "va": {
+        "intro": "En este número, avisos de servicis digitals i novetats educatives.",
+        "puntos": [
+          "Identitat Digital recorda la llicència A3 de Microsoft 365 en secundària.",
+          "El model d'aula normalitzat de LliureX s'imposa en la renovació d'equips: el cas d'un centre.",
+          "EduTicTac Prompt 1.0 i EduHoot 2, novetats lliures per a l'aula."
+        ]
+      }
+    }
+  }
+}

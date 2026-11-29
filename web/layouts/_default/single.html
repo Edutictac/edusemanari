@@ -19,6 +19,8 @@
     {{ end }}
   </header>
 
+  {{ partial "imagen.html" (dict "pagina" . "modo" "articulo") }}
+
   <div class="articulo-texto">
     {{ .Content }}
   </div>

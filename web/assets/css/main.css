@@ -307,3 +307,13 @@ h1, h2, h3 { font-family: var(--titular); text-wrap: balance; font-optical-sizin
 
 .buscar-orden { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem; margin-top: .75rem; font-family: var(--util); font-size: .85rem; color: var(--gris); }
 .buscar-orden select { max-width: 100%; padding: .4rem .65rem; border: 1px solid var(--filete); border-radius: 2px; background: var(--hoja); color: var(--tinta); font: inherit; }
+
+/* Imagen de pieza (front matter `imagen`) */
+.pieza-imagen { margin: 0 0 1rem; }
+.pieza-imagen img { display: block; width: 100%; border: 1px solid var(--filete); background: var(--hoja); }
+.pieza-imagen--articulo { max-width: var(--lectura); margin: 0 0 1.6rem; }
+.pieza-imagen--articulo img { max-height: 80vh; width: auto; max-width: 100%; margin: 0 auto; }
+.pieza-imagen--tarjeta img, .pieza-imagen--portada img { aspect-ratio: 16 / 9; object-fit: cover; object-position: top center; }
+.pieza-imagen figcaption { font-family: var(--util); font-size: .8rem; color: var(--gris); margin-top: .45rem; line-height: 1.4; }
+.pieza-imagen-credito { white-space: nowrap; }
+.pieza-imagen-credito::before { content: "· "; }

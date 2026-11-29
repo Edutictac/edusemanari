@@ -1,4 +1,6 @@
 <article class="pieza">
+
+  {{ partial "imagen.html" (dict "pagina" . "modo" "tarjeta") }}
   {{ partial "antetitulo.html" . }}
   <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
   {{ with .Params.entradilla }}<p class="entradilla">{{ . }}</p>{{ end }}

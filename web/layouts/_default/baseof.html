@@ -12,6 +12,8 @@
   <meta property="og:site_name" content="{{ site.Title }}">
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
+  {{ with .Params.imagen }}<meta property="og:image" content="{{ .src | absURL }}">{{ with .alt }}
+  <meta property="og:image:alt" content="{{ . }}">{{ end }}{{ end }}
   <meta name="color-scheme" content="light dark">
   {{- range .AllTranslations }}
   <link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">
