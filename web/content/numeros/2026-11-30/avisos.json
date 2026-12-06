@@ -1,0 +1,112 @@
+{
+  "general": {
+    "es": {
+      "intro": "Noticias y conversaciones de las comunidades docentes del 29 de noviembre al 5 de diciembre.",
+      "puntos": [
+        "Se presenta un curso de 32 h del CEFIRE de IA para Infantil y Primaria, coordinado por Samuel Soriano, del 25 de enero al 28 de febrero.",
+        "EduTicTac publica su repositorio de aplicaciones para Linux, un artículo sobre agentes de Copilot y dos breves de IA.",
+        "Una resolución refuerza la seguridad de la videovigilancia en los centros, y la comunidad comparte eduwifi-watchdog para las conexiones del aula."
+      ]
+    },
+    "va": {
+      "intro": "Notícies i converses de les comunitats docents del 29 de novembre al 5 de desembre.",
+      "puntos": [
+        "Es presenta un curs de 32 h del CEFIRE d’IA per a Infantil i Primària, coordinat per Samuel Soriano, del 25 de gener al 28 de febrer.",
+        "EduTicTac publica el seu repositori d’aplicacions per a Linux, un article sobre agents de Copilot i dos breus d’IA.",
+        "Una resolució reforça la seguretat de la videovigilància en els centres, i la comunitat compartix eduwifi-watchdog per a les connexions de l’aula."
+      ]
+    }
+  },
+  "grupos": {
+    "edutictac": {
+      "es": {
+        "intro": "En este número, novedades de EduTicTac y de su blog, además de la actualidad de la comunidad.",
+        "puntos": [
+          "Curso de 32 h del CEFIRE de IA para Infantil y Primaria, coordinado por Samuel Soriano.",
+          "Repositorio APT de aplicaciones para Linux, artículo sobre agentes de Copilot y dos breves de IA.",
+          "eduwifi-watchdog, de Eduardo Millán, para reconectar la wifi del aula."
+        ]
+      },
+      "va": {
+        "intro": "En este número, novetats d’EduTicTac i del seu blog, a més de l’actualitat de la comunitat.",
+        "puntos": [
+          "Curs de 32 h del CEFIRE d’IA per a Infantil i Primària, coordinat per Samuel Soriano.",
+          "Repositori APT d’aplicacions per a Linux, article sobre agents de Copilot i dos breus d’IA.",
+          "eduwifi-watchdog, d’Eduardo Millán, per a reconnectar la wifi de l’aula."
+        ]
+      }
+    },
+    "portaledu": {
+      "es": {
+        "intro": "En este número, avisos de PortalEdu y temas de la comunidad.",
+        "puntos": [
+          "PortalEdu adaptará automáticamente los formularios a Gravity Forms 4; revisad los que usan columnas por CSS.",
+          "Curso de 32 h del CEFIRE de IA para Infantil y Primaria, coordinado por Samuel Soriano.",
+          "EduTicTac presenta su repositorio de aplicaciones para Linux."
+        ]
+      },
+      "va": {
+        "intro": "En este número, avisos de PortalEdu i temes de la comunitat.",
+        "puntos": [
+          "PortalEdu adaptarà automàticament els formularis a Gravity Forms 4; reviseu els que usen columnes per CSS.",
+          "Curs de 32 h del CEFIRE d’IA per a Infantil i Primària, coordinat per Samuel Soriano.",
+          "EduTicTac presenta el seu repositori d’aplicacions per a Linux."
+        ]
+      }
+    },
+    "aules": {
+      "es": {
+        "intro": "En este número, dudas de Aules y novedades de EduTicTac.",
+        "puntos": [
+          "Dudas sobre cómo revisar las anotaciones sin entrar participante a participante.",
+          "Aules confirma dos incidencias del libro de calificaciones y explica cómo evitarlas.",
+          "Curso de 32 h del CEFIRE de IA para Infantil y Primaria, coordinado por Samuel Soriano."
+        ]
+      },
+      "va": {
+        "intro": "En este número, dubtes d’Aules i novetats d’EduTicTac.",
+        "puntos": [
+          "Dubtes sobre com revisar les anotacions sense entrar participant a participant.",
+          "Aules confirma dos incidències del llibre de qualificacions i explica com evitar-les.",
+          "Curs de 32 h del CEFIRE d’IA per a Infantil i Primària, coordinat per Samuel Soriano."
+        ]
+      }
+    },
+    "comunitat_lliurex": {
+      "es": {
+        "intro": "En este número, LliureX, seb-linux y las herramientas de EduTicTac.",
+        "puntos": [
+          "seb-linux, de Jvr2022, con adaptación de Canx para LliureX 23.",
+          "LliureX explicado por su equipo en el podcast La Era de las Distros.",
+          "Curso de 32 h del CEFIRE de IA para Infantil y Primaria, coordinado por Samuel Soriano."
+        ]
+      },
+      "va": {
+        "intro": "En este número, LliureX, seb-linux i les eines d’EduTicTac.",
+        "puntos": [
+          "seb-linux, de Jvr2022, amb adaptació de Canx per a LliureX 23.",
+          "LliureX explicat pel seu equip en el podcast La Era de las Distros.",
+          "Curs de 32 h del CEFIRE d’IA per a Infantil i Primària, coordinat per Samuel Soriano."
+        ]
+      }
+    },
+    "cv_tic": {
+      "es": {
+        "intro": "En este número, avisos de la Generalitat y novedades de las comunidades.",
+        "puntos": [
+          "Resolución sobre la seguridad de los sistemas de videovigilancia en los centros públicos.",
+          "PortalEdu adaptará los formularios a Gravity Forms 4.",
+          "Curso de 32 h del CEFIRE de IA para Infantil y Primaria, coordinado por Samuel Soriano."
+        ]
+      },
+      "va": {
+        "intro": "En este número, avisos de la Generalitat i novetats de les comunitats.",
+        "puntos": [
+          "Resolució sobre la seguretat dels sistemes de videovigilància en els centres públics.",
+          "PortalEdu adaptarà els formularis a Gravity Forms 4.",
+          "Curs de 32 h del CEFIRE d’IA per a Infantil i Primària, coordinat per Samuel Soriano."
+        ]
+      }
+    }
+  }
+}

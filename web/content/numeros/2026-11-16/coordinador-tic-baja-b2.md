@@ -3,7 +3,7 @@ title: "¿Cuenta el tiempo de baja como coordinador TIC para el B2?"
 date: 2026-11-22
 weight: 9
 breve: true
-secciones: ["formacion"]
+secciones: ["debates"]
 oficial: false
 grupo_breve: "gestion"
 entradilla: "Un coordinador TIC de baja por paternidad pregunta si el periodo sigue contando para la convalidación. La respuesta del grupo: depende de cómo lo registre la dirección."

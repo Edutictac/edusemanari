@@ -3,7 +3,7 @@ title: "Compta el temps de baixa com a coordinador TIC per al B2?"
 date: 2026-11-22
 weight: 9
 breve: true
-secciones: ["formacion"]
+secciones: ["debates"]
 oficial: false
 grupo_breve: "gestion"
 entradilla: "Un coordinador TIC de baixa per paternitat pregunta si el període continua comptant per a la convalidació. La resposta del grup: depén de com ho registre la direcció."

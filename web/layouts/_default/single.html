@@ -34,7 +34,7 @@
     </ol>
     {{ end }}
     {{ with .Params.conversacion }}
-    <p class="articulo-conversacion">{{ i18n "conversacion" }}: {{ range $i, $c := . }}{{ if $i }}, {{ end }}<a href="{{ $c }}" rel="noopener">{{ replaceRE "^https://t.me/" "@" $c | replaceRE "/\\d+$" "" }}</a>{{ end }}</p>
+    <p class="articulo-conversacion">{{ i18n "conversacion" }}: {{ range $i, $c := . }}{{ if $i }}, {{ end }}<a href="{{ $c }}" rel="noopener">{{ replaceRE "^https://t.me/" "@" $c }}</a>{{ end }}</p>
     {{ end }}
   </footer>
   {{ end }}
