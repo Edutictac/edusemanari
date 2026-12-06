@@ -17,5 +17,9 @@
     "comunitat_lliurex",
     "cv_tic"
   ],
-  "announce_language": "es"
+  "announce_language": "es",
+  "blog_feeds": [
+    "https://edutictac.es/blog/?feed=rss2"
+  ],
+  "blog_seccion": "herramientas"
 }

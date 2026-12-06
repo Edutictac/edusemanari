@@ -38,6 +38,13 @@ comunidades:
     es: "Comunidad de usuarios del sistema operativo LliureX creada en la Comunitat Valenciana, para compartir conocimiento."
     va: "Comunitat d'usuaris del sistema operatiu LliureX creada a la Comunitat Valenciana, per a compartir coneixement."
 
+  - nombre: "Blog de EduTicTac"
+    usuario: "Blog EduTicTac"
+    url: "https://edutictac.es/blog/"
+    tipo: web
+    desde: 2026-12-06
+    es: "Entradas del profesorado y del equipo en los blogs de la red EduTicTac. Se incluyen las de cualquier persona que publique."
+    va: "Entrades del professorat i de l'equip als blogs de la xarxa EduTicTac. S'inclouen les de qualsevol persona que publique."
 oficiales:
   - nombre: "Portal Edu"
     url: "https://portal.edu.gva.es/"

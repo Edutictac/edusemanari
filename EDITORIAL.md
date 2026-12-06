@@ -4,6 +4,10 @@
 
 - Fuentes iniciales: grupos públicos `@edutictac` y `@portaledu`, y canal
   público `@cv_tic` cuando el bot tenga acceso a sus publicaciones.
+- Blog de EduTicTac: las entradas que publique cualquier persona en el blog de
+  EduTicTac (`edutictac.es/blog/`) entran automáticamente cada semana como
+  breves en borrador, con su autoría y el enlace a la entrada. Siguen la regla
+  de revisión: una persona decide si se amplían, se agrupan o se descartan.
 - Periodicidad: semanal, zona `Europe/Madrid`.
 - Ediciones: castellano y valenciano/catalán.
 - Destino: web estática propia (Hugo) en EduTicTac Pages,

@@ -76,6 +76,30 @@ servicio que:
 5. envía al Telegram personal un resumen con el número de mensajes por grupo y
    el enlace a la vista previa.
 
+### Blog de EduTicTac como fuente
+
+Además de Telegram, el borrador recoge las entradas que cualquier persona haya
+publicado esa semana en el blog de EduTicTac (`https://edutictac.es/blog/`, que
+agrega los blogs personales de la red). Para cada entrada de la ventana
+(domingo 00:00 a sábado 23:59, hora de Madrid):
+
+- se lee el canal RSS del blog principal y, de cada blog personal que aparece en él, su propio canal, que
+  tiene la autoría correcta y las entradas más recientes (el principal puede ir con retraso);
+- se guarda en `exports/AAAA-MM-DD.json` (clave `blog`);
+- se crea un breve `blog-….md` y `blog-….va.md` en la carpeta del número, con
+  `draft: true`, la autoría, el enlace a la entrada y un extracto automático.
+
+El añadido es idempotente y respeta la edición humana: no sobrescribe un breve
+existente, no repite una entrada que ya aparezca en cualquier número (por
+ejemplo, una pieza redactada a mano) y no recrea un breve que se descartó
+a propósito. El resumen de Telegram indica cuántas entradas se añadieron y avisa
+si algún canal no se pudo leer. Como todo borrador, hay que revisarlo, ampliarlo
+o descartarlo antes de quitar `draft: true`.
+
+Configuración opcional en `config.json`: `blog_feeds` (lista de canales; por
+defecto el del blog principal; `[]` lo desactiva) y `blog_seccion` (sección de
+los breves; por defecto `herramientas`).
+
 No redacta el número: la selección y la redacción siguen siendo humanas. Si algo
 falla, el propio flujo intenta enviar un aviso de error. Para probarlo sin enviar
 nada: `scripts/draft-week.sh --week 2026-11-16 --no-notify`.

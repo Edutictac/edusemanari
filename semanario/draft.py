@@ -10,6 +10,9 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from .announce import front_matter
+from .blog import (
+    DEFAULT_FEEDS, DEFAULT_SECTION, add_blog_breves, posts_in_week, serializable,
+)
 from .storage import connect, load_config, week_messages
 
 
@@ -85,7 +88,7 @@ def ensure_skeleton(week, numeros_dir=NUMEROS_DIR):
     return created
 
 
-def export_materials(config, week):
+def export_materials(config, week, blog_posts=None):
     EXPORTS_DIR.mkdir(parents=True, exist_ok=True)
     os.chmod(EXPORTS_DIR, 0o700)
     db = connect(config["database"])
@@ -94,6 +97,7 @@ def export_materials(config, week):
         "week_start": (week - timedelta(days=1)).isoformat(),
         "week_end": (week + timedelta(days=5)).isoformat(),
         "messages": messages,
+        "blog": serializable(blog_posts or []),
     }
     path = EXPORTS_DIR / f"{week.isoformat()}.json"
     descriptor = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
@@ -145,7 +149,7 @@ def notify(text):
 
 
 def compose_draft_message(numero, week, messages, host, port, exported, created,
-                          groups=None):
+                          groups=None, blog=None):
     desde = week - timedelta(days=1)
     hasta = week + timedelta(days=5)
     counts = Counter(message["group"] for message in messages)
@@ -163,6 +167,15 @@ def compose_draft_message(numero, week, messages, host, port, exported, created,
         f"Vista previa: {url}",
         f"Materiales privados: {exported}",
     ]
+    if blog is not None:
+        añadidas = len(blog["created"]) // 2
+        lines.append(
+            f"Blog de EduTicTac: {len(blog['posts'])} entradas esta semana"
+            + (f" ({añadidas} añadidas como breves en borrador)" if añadidas
+               else " (ninguna nueva por añadir)")
+        )
+        for feed, error in blog["errors"].items():
+            lines.append(f"⚠️ No he podido leer el blog ({feed}): {error}")
     if created:
         lines.append("He creado el índice del número con draft: true.")
     return "\n".join(lines)
@@ -184,14 +197,21 @@ def main(argv=None):
             raise ValueError("La semana debe empezar en lunes")
         config = load_config(args.config)
         created = ensure_skeleton(week)
-        exported, messages = export_materials(config, week)
+        feeds = config.get("blog_feeds", DEFAULT_FEEDS)
+        posts, blog_errors = posts_in_week(feeds, week, config["timezone"]) if feeds else ([], {})
+        exported, messages = export_materials(config, week, posts)
+        blog_created = add_blog_breves(
+            connect(config["database"]), NUMEROS_DIR, week, posts, config["timezone"],
+            section=config.get("blog_seccion", DEFAULT_SECTION),
+        )
+        blog = {"posts": posts, "created": blog_created, "errors": blog_errors} if feeds else None
         if not args.no_build:
             build_preview(args.host, args.port)
             restart_preview()
         numero = front_matter(NUMEROS_DIR / week.isoformat() / "_index.md")["numero"]
         message = compose_draft_message(
             numero, week, messages, args.host, args.port, exported, created,
-            groups=config.get("groups"),
+            groups=config.get("groups"), blog=blog,
         )
         if not args.no_notify:
             notify(message)
