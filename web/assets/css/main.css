@@ -294,6 +294,7 @@ h1, h2, h3 { font-family: var(--titular); text-wrap: balance; font-optical-sizin
 .pieza-accion { max-width: var(--lectura); margin: 1rem 0; padding: .75rem 1rem; border-left: 3px solid var(--acento); background: var(--hoja); }
 .bloque-titulo { margin: 0 0 .8rem; padding-bottom: .5rem; border-bottom: 3px double var(--tinta); font-family: var(--util); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; }
 .numero-comunidad .rejilla { margin-top: 0; padding-top: .5rem; border-top: 0; }
+.numero-articulos > section + section { margin-top: 2rem; }
 .breves h3 { margin: 1.2rem 0 .6rem; font-family: var(--util); font-size: .74rem; letter-spacing: .06em; text-transform: uppercase; color: var(--gris); }
 .breves li > a { display: block; }
 .breves li p { margin: .3rem 0 0; color: var(--gris); font-size: .95rem; }

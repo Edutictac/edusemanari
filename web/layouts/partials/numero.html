@@ -5,7 +5,8 @@
 {{- $breves := where $pagina.Pages "Params.breve" true -}}
 {{- $comunidad := slice -}}
 {{- $oficiales := slice -}}
-{{- range $piezas.ByWeight }}{{ if partial "es-oficial.html" . }}{{ $oficiales = $oficiales | append . }}{{ else }}{{ $comunidad = $comunidad | append . }}{{ end }}{{ end -}}
+{{- $blog := slice -}}
+{{- range $piezas.ByWeight }}{{ if .Params.origen_blog }}{{ $blog = $blog | append . }}{{ else if partial "es-oficial.html" . }}{{ $oficiales = $oficiales | append . }}{{ else }}{{ $comunidad = $comunidad | append . }}{{ end }}{{ end -}}
 {{- /* Abre el número la pieza destacada (sea o no oficial); si no hay, la primera de las comunidades. */ -}}
 {{- $principal := false -}}
 {{- with where $piezas.ByWeight "Params.destacado" true }}{{ $principal = index . 0 }}{{ else }}{{ with $comunidad }}{{ $principal = index . 0 }}{{ end }}{{ end -}}
@@ -14,6 +15,9 @@
 {{- $tmp := slice -}}
 {{- range $oficiales }}{{ if ne . $principal }}{{ $tmp = $tmp | append . }}{{ end }}{{ end -}}
 {{- $oficiales = $tmp -}}
+{{- $tmp = slice -}}
+{{- range $blog }}{{ if ne . $principal }}{{ $tmp = $tmp | append . }}{{ end }}{{ end -}}
+{{- $blog = $tmp -}}
 <section class="numero">
   <div class="numero-rotulo">
     <span>{{ i18n "numero" }} {{ $pagina.Params.numero }}</span>
@@ -25,6 +29,7 @@
   <nav class="numero-indice" aria-label="{{ i18n "en_este_numero" }}">
     {{ with $principal }}<a href="#destacada-{{ $pagina.Params.numero }}">{{ i18n "destacada" }}</a>{{ end }}
     {{ with $oficiales }}<a href="#oficiales-bloque-{{ $pagina.Params.numero }}">{{ i18n "oficiales" }}</a>{{ end }}
+    {{ with $blog }}<a href="#blog-{{ $pagina.Params.numero }}">{{ i18n "desde_blog" }}</a>{{ end }}
     {{ with $resto }}<a href="#comunidad-{{ $pagina.Params.numero }}">{{ i18n "comunidad" }}</a>{{ end }}
     {{ with $breves }}<a href="#breves-{{ $pagina.Params.numero }}">{{ i18n "en_breve" }}</a>{{ end }}
   </nav>
@@ -69,6 +74,15 @@
   {{ end }}
   </div>
   <div class="numero-cuerpo">
+    <div class="numero-articulos">
+    {{ with $blog }}
+    <section class="numero-comunidad" aria-labelledby="blog-{{ $pagina.Params.numero }}">
+      <h2 class="bloque-titulo" id="blog-{{ $pagina.Params.numero }}">{{ i18n "desde_blog" }}</h2>
+      <div class="rejilla">
+        {{ range . }}{{ partial "pieza-corta.html" . }}{{ end }}
+      </div>
+    </section>
+    {{ end }}
     {{ with $resto }}
     <section class="numero-comunidad" aria-labelledby="comunidad-{{ $pagina.Params.numero }}">
       <h2 class="bloque-titulo" id="comunidad-{{ $pagina.Params.numero }}">{{ i18n "comunidad" }}</h2>
@@ -77,6 +91,7 @@
       </div>
     </section>
     {{ end }}
+    </div>
     {{ with $breves.ByWeight }}
     <aside class="breves" aria-labelledby="breves-{{ $pagina.Params.numero }}">
       <h2 id="breves-{{ $pagina.Params.numero }}">{{ i18n "en_breve" }}</h2>

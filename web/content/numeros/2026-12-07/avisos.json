@@ -1,0 +1,102 @@
+{
+  "general": {
+    "es": {
+      "intro": "Edición adelantada: noticias y conversaciones recogidas hasta el sábado 12 de diciembre.",
+      "puntos": [
+        "tafol presenta GNU/Linux València y un encuentro sobre software libre el 15 de diciembre.",
+        "Circuit Lab, de Gerard Falco, propone simulación de placas para el aula; TotTicTac reúne aplicaciones de Samuel Soriano.",
+        "Consultas de la comunidad sobre Epoptes, perfiles de LliureX, pantallas y PortalEdu."
+      ]
+    },
+    "va": {
+      "intro": "Edició avançada: notícies i converses recollides fins al dissabte 12 de desembre.",
+      "puntos": [
+        "tafol presenta GNU/Linux València i una trobada sobre programari lliure el 15 de desembre.",
+        "Circuit Lab, de Gerard Falco, proposa simulació de plaques per a l’aula; TotTicTac reunix aplicacions de Samuel Soriano.",
+        "Consultes de la comunitat sobre Epoptes, perfils de LliureX, pantalles i PortalEdu."
+      ]
+    }
+  },
+  "grupos": {
+    "edutictac": {
+      "es": {
+        "intro": "Edición adelantada: noticias y conversaciones recogidas hasta el sábado 12 de diciembre.",
+        "puntos": [
+          "tafol presenta GNU/Linux València y un encuentro sobre software libre el 15 de diciembre.",
+          "Circuit Lab, de Gerard Falco, propone simulación de placas para el aula; TotTicTac reúne aplicaciones de Samuel Soriano.",
+          "Consultas de la comunidad sobre Epoptes, perfiles de LliureX, pantallas y PortalEdu."
+        ]
+      },
+      "va": {
+        "intro": "Edició avançada: notícies i converses recollides fins al dissabte 12 de desembre.",
+        "puntos": [
+          "tafol presenta GNU/Linux València i una trobada sobre programari lliure el 15 de desembre.",
+          "Circuit Lab, de Gerard Falco, proposa simulació de plaques per a l’aula; TotTicTac reunix aplicacions de Samuel Soriano.",
+          "Consultes de la comunitat sobre Epoptes, perfils de LliureX, pantalles i PortalEdu."
+        ]
+      }
+    },
+    "portaledu": {
+      "es": {
+        "intro": "En este número, una consulta de PortalEdu Blogs.",
+        "puntos": [
+          "Distintas cuentas muestran menús diferentes al editar bloques; la consulta sigue abierta."
+        ]
+      },
+      "va": {
+        "intro": "En este número, una consulta de PortalEdu Blogs.",
+        "puntos": [
+          "Diferents comptes mostren menús diferents en editar blocs; la consulta continua oberta."
+        ]
+      }
+    },
+    "aules": {
+      "es": {
+        "intro": "Recursos y conversaciones docentes de esta semana.",
+        "puntos": [
+          "Circuit Lab, de Gerard Falco, ofrece una interfaz de simulación para ESP32-C3 y RP2040-Zero."
+        ]
+      },
+      "va": {
+        "intro": "Recursos i converses docents d’esta setmana.",
+        "puntos": [
+          "Circuit Lab, de Gerard Falco, oferix una interfície de simulació per a ESP32-C3 i RP2040-Zero."
+        ]
+      }
+    },
+    "comunitat_lliurex": {
+      "es": {
+        "intro": "Conversaciones de la comunidad LliureX.",
+        "puntos": [
+          "Un centro sigue investigando una detección irregular en Epoptes.",
+          "Consulta abierta sobre la gestión de perfiles del alumnado en el aula normalizada."
+        ]
+      },
+      "va": {
+        "intro": "Converses de la comunitat LliureX.",
+        "puntos": [
+          "Un centre continua investigant una detecció irregular en Epoptes.",
+          "Consulta oberta sobre la gestió de perfils de l’alumnat a l’aula normalitzada."
+        ]
+      }
+    },
+    "cv_tic": {
+      "es": {
+        "intro": "Edición adelantada: noticias y conversaciones recogidas hasta el sábado 12 de diciembre.",
+        "puntos": [
+          "tafol presenta GNU/Linux València y un encuentro sobre software libre el 15 de diciembre.",
+          "Circuit Lab, de Gerard Falco, propone simulación de placas para el aula; TotTicTac reúne aplicaciones de Samuel Soriano.",
+          "Consultas de la comunidad sobre Epoptes, perfiles de LliureX, pantallas y PortalEdu."
+        ]
+      },
+      "va": {
+        "intro": "Edició avançada: notícies i converses recollides fins al dissabte 12 de desembre.",
+        "puntos": [
+          "tafol presenta GNU/Linux València i una trobada sobre programari lliure el 15 de desembre.",
+          "Circuit Lab, de Gerard Falco, proposa simulació de plaques per a l’aula; TotTicTac reunix aplicacions de Samuel Soriano.",
+          "Consultes de la comunitat sobre Epoptes, perfils de LliureX, pantalles i PortalEdu."
+        ]
+      }
+    }
+  }
+}

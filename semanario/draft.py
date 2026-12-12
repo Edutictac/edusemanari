@@ -198,10 +198,10 @@ def main(argv=None):
         config = load_config(args.config)
         created = ensure_skeleton(week)
         feeds = config.get("blog_feeds", DEFAULT_FEEDS)
-        posts, blog_errors = posts_in_week(feeds, week, config["timezone"]) if feeds else ([], {})
+        posts, blog_errors = posts_in_week(feeds, week, config["timezone"].key) if feeds else ([], {})
         exported, messages = export_materials(config, week, posts)
         blog_created = add_blog_breves(
-            connect(config["database"]), NUMEROS_DIR, week, posts, config["timezone"],
+            connect(config["database"]), NUMEROS_DIR, week, posts, config["timezone"].key,
             section=config.get("blog_seccion", DEFAULT_SECTION),
         )
         blog = {"posts": posts, "created": blog_created, "errors": blog_errors} if feeds else None
