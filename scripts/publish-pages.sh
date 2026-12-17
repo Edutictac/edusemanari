@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Compila la web con Hugo y la publica en la rama `pages` del remoto Forgejo.
-# EduTicTac Pages la sirve en https://pages.edutictac.es/Edutictac/edusemanari/
+# EduTicTac Pages la sirve en https://pages.edutictac.es/Edutictac/edusetmanari/
 # Los números con `draft: true` no se publican: aprobar un número es quitar esa línea.
 remote="${PAGES_REMOTE:-edutictac}"
 announce=1
@@ -70,7 +70,7 @@ else
   git push "$remote" HEAD:refs/heads/pages
 fi
 
-echo "Publicado en https://pages.edutictac.es/Edutictac/edusemanari/"
+echo "Publicado en https://pages.edutictac.es/Edutictac/edusetmanari/"
 cd "$project_dir"
 
 if [[ "$announce" == 1 ]]; then

@@ -4,7 +4,7 @@
   "retention_days": 35,
   "bot_username": "nombre_del_bot_nuevo",
   "token_pass_entry": "telegram/nombre_del_bot_nuevo",
-  "site_url": "https://pages.edutictac.es/Edutictac/edusemanari",
+  "site_url": "https://pages.edutictac.es/Edutictac/edusetmanari",
   "groups": [
     "edutictac",
     "cv_tic",

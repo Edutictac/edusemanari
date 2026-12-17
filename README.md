@@ -11,7 +11,7 @@ El proyecto tiene dos partes:
 
 - `semanario/`: recogida de Telegram y exportación semanal (Python).
 - `web/`: la web del semanario (Hugo), que se publica en EduTicTac Pages:
-  `https://pages.edutictac.es/Edutictac/edusemanari/`.
+  `https://pages.edutictac.es/Edutictac/edusetmanari/`.
 
 ## Preparación
 
@@ -249,7 +249,7 @@ desde `web/static/fonts/`, todas con licencia SIL Open Font License 1.1.
 ### Nombre del proyecto y compatibilidad
 
 El nombre es **EduSetmanari**. Se conservan los identificadores técnicos y la
-ruta histórica `/Edutictac/edusemanari/` para que sigan funcionando los enlaces
+ruta histórica `/Edutictac/edusetmanari/` para que sigan funcionando los enlaces
 compartidos, los remotos Git y los servicios instalados. El paquete Python
 `semanario` usa el término castellano. La preferencia de idioma guardada antes
 del cambio de nombre se recupera automáticamente.

@@ -34,7 +34,7 @@ def load_config(path):
         raise ValueError("announce_threads debe asociar grupos con identificadores de tema positivos")
     config["announce_threads"] = {group.lstrip("@").lower(): thread_id for group, thread_id in threads.items()}
     config["site_url"] = config.get(
-        "site_url", "https://pages.edutictac.es/Edutictac/edusemanari"
+        "site_url", "https://pages.edutictac.es/Edutictac/edusetmanari"
     ).rstrip("/")
     config["timezone"] = ZoneInfo(config.get("timezone", "Europe/Madrid"))
     config["retention_days"] = int(config.get("retention_days", 35))

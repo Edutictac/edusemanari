@@ -11,7 +11,7 @@
 - Periodicidad: semanal, zona `Europe/Madrid`.
 - Ediciones: castellano y valenciano/catalán.
 - Destino: web estática propia (Hugo) en EduTicTac Pages,
-  `https://pages.edutictac.es/Edutictac/edusemanari/`.
+  `https://pages.edutictac.es/Edutictac/edusetmanari/`.
 - Secciones: los avisos contrastados en las webs de los servicios educativos
   van a secciones propias y se distinguen de las experiencias y debates de la
   comunidad. `@cv_tic` es un canal no oficial, aunque difunda avisos de Conselleria.
