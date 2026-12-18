@@ -33,6 +33,17 @@ def load_config(path):
     ):
         raise ValueError("announce_threads debe asociar grupos con identificadores de tema positivos")
     config["announce_threads"] = {group.lstrip("@").lower(): thread_id for group, thread_id in threads.items()}
+    default_language = config.get("announce_language", "es")
+    languages = config.get("announce_languages", {})
+    if default_language not in ("es", "va") or not isinstance(languages, dict) or not all(
+        isinstance(group, str) and group and language in ("es", "va")
+        for group, language in languages.items()
+    ):
+        raise ValueError("announce_language y announce_languages solo admiten es o va")
+    config["announce_language"] = default_language
+    config["announce_languages"] = {
+        group.lstrip("@").lower(): language for group, language in languages.items()
+    }
     config["site_url"] = config.get(
         "site_url", "https://pages.edutictac.es/Edutictac/edusetmanari"
     ).rstrip("/")

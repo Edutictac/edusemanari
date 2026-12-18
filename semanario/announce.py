@@ -144,6 +144,11 @@ def wait_for_url(url, seconds):
         time.sleep(min(15, remaining))
 
 
+def announce_language(config, group):
+    """Idioma del aviso: el propio del grupo o, si no tiene, el general."""
+    return config.get("announce_languages", {}).get(group, config.get("announce_language", "es"))
+
+
 def resolve_chat_id(db, group):
     row = db.execute(
         """SELECT chat_id FROM messages WHERE group_username=?
@@ -165,7 +170,7 @@ def announce(config, week=None, dry_run=False, force=False, wait=300,
     messages = {
         group: compose_message(
             numero, url, group=group, week=week,
-            language=config.get("announce_language", "es"), numeros_dir=numeros_dir,
+            language=announce_language(config, group), numeros_dir=numeros_dir,
         )
         for group in groups
     }

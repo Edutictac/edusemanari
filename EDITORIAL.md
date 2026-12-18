@@ -93,6 +93,10 @@
   junto al número y se revisan antes de enviarlos. No se rellenan con novedades
   ajenas al grupo si hay menos material; se conservan las atribuciones y límites
   de las piezas originales.
+- Los grupos `@robotica_infantil_y_primaria_cv` y `@robotica_secundaria_cv`
+  (desde el 2026-12-18) reciben el aviso en castellano, con perfil propio en
+  `avisos.json` centrado en robótica educativa de su etapa. Si una semana no hay
+  piezas de robótica, el aviso lo dice con naturalidad y remite al número.
 - Ofrecer un canal visible para correcciones y retiradas.
 
 ## Estado de implementación

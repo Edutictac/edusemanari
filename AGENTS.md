@@ -8,7 +8,7 @@ Semanario bilingüe (castellano y valenciano) a partir de comunidades docentes d
 - `web/`: web Hugo. Contenido en `web/content/`, plantillas en `web/layouts/`, estilos en `web/assets/css/`.
 - `scripts/publish-pages.sh`: publica la web en EduTicTac Pages (rama `pages` del remoto Forgejo `edutictac`) y avisa en los grupos participantes.
 - `scripts/draft-week.sh` y `systemd/edusemanari-draft.{service,timer}`: preparan el borrador semanal (exportación privada y vista previa en la tailnet) los domingos a las 08:30. `systemd/edusemanari-preview.service` sirve la vista previa en el puerto 8123.
-- `semanario/announce.py`: envía el aviso de una edición publicada a `announce_groups` (`@edutictac`, `@portaledu`, `@aules`, `@comunitat_lliurex` y `@cv_tic`).
+- `semanario/announce.py`: envía el aviso de una edición publicada a `announce_groups` (`@edutictac`, `@portaledu`, `@aules`, `@comunitat_lliurex`, `@cv_tic`, `@robotica_infantil_y_primaria_cv` y `@robotica_secundaria_cv`). Los dos grupos de robótica reciben el aviso en castellano (`announce_languages`) y su propio perfil en `avisos.json`; el resto, en valenciano.
 - `systemd/edusemanari-collector.service`: unidad de usuario enlazada con `systemctl --user link`.
 
 ## Comandos

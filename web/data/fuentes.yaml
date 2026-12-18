@@ -38,6 +38,21 @@ comunidades:
     es: "Comunidad de usuarios del sistema operativo LliureX creada en la Comunitat Valenciana, para compartir conocimiento."
     va: "Comunitat d'usuaris del sistema operatiu LliureX creada a la Comunitat Valenciana, per a compartir coneixement."
 
+  - nombre: "Robótica Educativa en Infantil y Primaria"
+    usuario: "@robotica_infantil_y_primaria_cv"
+    url: "https://t.me/robotica_infantil_y_primaria_cv"
+    tipo: grupo
+    desde: 2026-12-18
+    es: "Grupo para compartir experiencias de robótica educativa, sobre todo en infantil y primaria (Makey Makey, Bee-Bot, mBot…)."
+    va: "Grup per a compartir experiències de robòtica educativa, sobretot en infantil i primària (Makey Makey, Bee-Bot, mBot…)."
+  - nombre: "Robótica Educativa en Secundaria"
+    usuario: "@robotica_secundaria_cv"
+    url: "https://t.me/robotica_secundaria_cv"
+    tipo: grupo
+    desde: 2026-12-18
+    es: "Grupo para compartir experiencias de robótica educativa, sobre todo en secundaria y en los últimos cursos de primaria (mBot, Ranger…)."
+    va: "Grup per a compartir experiències de robòtica educativa, sobretot en secundària i en els últims cursos de primària (mBot, Ranger…)."
+
   - nombre: "Blog de EduTicTac"
     usuario: "Blog EduTicTac"
     url: "https://edutictac.es/blog/"

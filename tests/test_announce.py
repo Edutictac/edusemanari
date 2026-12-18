@@ -130,6 +130,17 @@ class AnnounceTest(unittest.TestCase):
             announce(config, week="2026-11-02", wait=0, numeros_dir=self.numeros)
             self.assertEqual(api.return_value.call.call_count, 2)
 
+    def test_group_language_overrides_default_language(self):
+        self.notices()
+        config = {"site_url": "https://example.test", "announce_groups": ["aules", "comunitat_lliurex"],
+                  "announce_language": "va", "announce_languages": {"comunitat_lliurex": "es"}}
+        with redirect_stdout(io.StringIO()) as out:
+            announce(config, week="2026-11-02", dry_run=True, numeros_dir=self.numeros)
+        aules, lliurex = out.getvalue().split("[dry-run] @comunitat_lliurex")
+        self.assertIn("En castellà i valencià.", aules)
+        self.assertIn("En castellano y valenciano.", lliurex)
+        self.assertIn("Acceso a LliureX ES", lliurex)
+
     def test_invalid_notice_stops_all_delivery_before_credentials(self):
         folder, data = self.notices()
         data["grupos"]["comunitat_lliurex"]["es"]["puntos"] = []
