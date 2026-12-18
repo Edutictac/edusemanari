@@ -73,6 +73,10 @@
   difusión que destaquen el trabajo, en castellano y valenciano. Añadir un enlace
   directo y visible al recurso en el cuerpo; citar una fuente al pie no sustituye
   el reconocimiento al creador.
+- Los avisos de difusión solo llevan un enlace: el del número. Los titulares
+  nombran la obra y su autoría sin URL. Como excepción, en temas de mucha
+  importancia y con el visto bueno del usuario, un aviso puede enlazar un
+  recurso; `announce.py` fija la previsualización de Telegram en el número.
 - Distinguir «la web afirma que ofrece X» de «X funciona». La segunda frase
   exige una prueba propia, que esta primera versión no hace.
 - No convertir discusiones o rumores en noticias por el hecho de aparecer

@@ -124,6 +124,8 @@ class AnnounceTest(unittest.TestCase):
             self.assertEqual(calls[0].args[1]["chat_id"], "@aules")
             self.assertIn("Copias de Aules", calls[0].args[1]["text"])
             self.assertEqual(calls[0].args[1]["message_thread_id"], 123)
+            self.assertEqual(calls[0].args[1]["link_preview_options"],
+                             {"url": "https://example.test/numeros/2026-11-02/"})
             self.assertNotIn("message_thread_id", calls[1].args[1])
             self.assertEqual(calls[1].args[1]["chat_id"], "@comunitat_lliurex")
             self.assertIn("Acceso a LliureX", calls[1].args[1]["text"])

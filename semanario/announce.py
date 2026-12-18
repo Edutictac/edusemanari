@@ -193,7 +193,12 @@ def announce(config, week=None, dry_run=False, force=False, wait=300,
         if not force and get_state(db, key):
             LOG.info("Aviso ya enviado a @%s; se omite", group)
             continue
-        payload = {"chat_id": resolve_chat_id(db, group), "text": messages[group]}
+        payload = {
+            "chat_id": resolve_chat_id(db, group),
+            "text": messages[group],
+            # La previsualización es siempre la del número, aunque el texto enlace recursos.
+            "link_preview_options": {"url": url},
+        }
         thread_id = config.get("announce_threads", {}).get(group)
         if thread_id is not None:
             payload["message_thread_id"] = thread_id
