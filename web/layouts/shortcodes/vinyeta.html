@@ -1,0 +1,8 @@
+{{- /* Imatge dins del cos d'una peça (p. ex. tires de vinyetes).
+       Ús: {{< vinyeta src="img/AAAA-MM-DD/fitxer.jpg" alt="…" pie="…" credito="…" ancho="800" alto="246" >}} */ -}}
+<figure class="pieza-imagen pieza-imagen--articulo">
+  <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}"{{ with .Get "ancho" }} width="{{ . }}"{{ end }}{{ with .Get "alto" }} height="{{ . }}"{{ end }} loading="lazy" decoding="async">
+  {{- if or (.Get "pie") (.Get "credito") }}
+  <figcaption>{{ with .Get "pie" }}{{ . }}{{ end }}{{ with .Get "credito" }} <span class="pieza-imagen-credito">{{ . }}</span>{{ end }}</figcaption>
+  {{- end }}
+</figure>
