@@ -5,7 +5,7 @@ weight: 1
 secciones:
 - aula
 oficial: false
-draft: true
+draft: false
 entradilla: 'EduSetmanari incorpora els grups de Telegram Robótica Educativa en Infantil y Primaria i Robótica Educativa en Secundaria. Esta setmana van arribar respostes concretes a una pregunta plantejada dies abans: com iniciar primer de primària en pensament computacional, programació i robòtica.'
 fuentes:
 - titulo: Robótica Educativa en Infantil y Primaria

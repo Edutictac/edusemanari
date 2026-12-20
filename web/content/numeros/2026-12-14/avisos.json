@@ -1,0 +1,148 @@
+{
+ "general": {
+  "es": {
+   "intro": "Número 6: noticias y conversaciones de la semana del 13 al 19 de diciembre.",
+   "puntos": [
+    "Damos la bienvenida a los grupos de robótica educativa de infantil y primaria y de secundaria.",
+    "school-llm-cluster, de Ruben Cancho, convierte los PC del centro en un servicio de IA local; además, el INTEF publica el Marco de Competencias Profesionales Docentes.",
+    "Cortes intermitentes en Aules, actividades H5P con IA y la nueva caja solidaria de EduTicTac en l’Aixeta."
+   ]
+  },
+  "va": {
+   "intro": "Número 6: notícies i converses de la setmana del 13 al 19 de desembre.",
+   "puntos": [
+    "Donem la benvinguda als grups de robòtica educativa d’infantil i primària i de secundària.",
+    "school-llm-cluster, de Ruben Cancho, convertix els PC del centre en un servei d’IA local; a més, l’INTEF publica el Marc de Competències Professionals Docents.",
+    "Talls intermitents en Aules, activitats H5P amb IA i la nova caixa solidària d’EduTicTac a l’Aixeta."
+   ]
+  }
+ },
+ "grupos": {
+  "edutictac": {
+   "es": {
+    "intro": "Lo más destacado de la comunidad EduTicTac esta semana.",
+    "puntos": [
+     "EduTicTac abre una caja solidaria en l’Aixeta; según el anuncio, los servicios siguen siendo libres y gratuitos.",
+     "Qué contaron los centros sobre la llegada del material de robótica de Escuela 4.0, y el INTEF publica el Marco de Competencias Profesionales Docentes.",
+     "Pruebas de contexto, equipos ORPD y, desde el blog, cc -t y cc -z de Samuel Soriano."
+    ]
+   },
+   "va": {
+    "intro": "El més destacat de la comunitat EduTicTac esta setmana.",
+    "puntos": [
+     "EduTicTac obri una caixa solidària a l’Aixeta; segons l’anunci, els serveis continuen sent lliures i gratuïts.",
+     "Què van contar els centres sobre l’arribada del material de robòtica d’Escola 4.0, i l’INTEF publica el Marc de Competències Professionals Docents.",
+     "Proves de context, equips ORPD i, des del blog, cc -t i cc -z de Samuel Soriano."
+    ]
+   }
+  },
+  "aules": {
+   "es": {
+    "intro": "Esta semana, en el grupo de Aules:",
+    "puntos": [
+     "Cortes intermitentes de Aules y otras webs de la GVA el 14 y el 15 de diciembre; en un centro, en pleno examen.",
+     "Cómo generar actividades H5P con IA, qué tipos guardan notas y un aviso sobre versiones.",
+     "La mensajería en la ESO: una impresión pendiente de confirmar."
+    ]
+   },
+   "va": {
+    "intro": "Esta setmana, en el grup d’Aules:",
+    "puntos": [
+     "Talls intermitents d’Aules i altres webs de la GVA el 14 i el 15 de desembre; en un centre, en ple examen.",
+     "Com generar activitats H5P amb IA, quins tipus guarden notes i un avís sobre versions.",
+     "La missatgeria a l’ESO: una impressió pendent de confirmar."
+    ]
+   }
+  },
+  "comunitat_lliurex": {
+   "es": {
+    "intro": "Conversaciones de la comunidad LliureX.",
+    "puntos": [
+     "school-llm-cluster, de Ruben Cancho: un clúster de IA local con los equipos del centro, con ajustes de red y de GPU.",
+     "ZowiDesktop, de Eduardo Millán, y el debate sobre mandos de juego: SDL, evdev o Qt.",
+     "lliurex-access-explainer, de Eduardo Millán, se propone al equipo de LliureX; además, Firefox en LliureX 23 y más contraste en Konsole."
+    ]
+   },
+   "va": {
+    "intro": "Converses de la comunitat LliureX.",
+    "puntos": [
+     "school-llm-cluster, de Ruben Cancho: un clúster d’IA local amb els equips del centre, amb ajustos de xarxa i de GPU.",
+     "ZowiDesktop, d’Eduardo Millán, i el debat sobre comandaments de joc: SDL, evdev o Qt.",
+     "lliurex-access-explainer, d’Eduardo Millán, es proposa a l’equip de LliureX; a més, Firefox a LliureX 23 i més contrast en Konsole."
+    ]
+   }
+  },
+  "portaledu": {
+   "es": {
+    "intro": "Número 6 de EduSetmanari.",
+    "puntos": [
+     "Una consulta abierta: ¿se podría usar WordPress Studio para editar la web del centro en PortalEdu?",
+     "Cortes intermitentes en Aules y otras webs de la GVA.",
+     "El INTEF publica el Marco de Competencias Profesionales Docentes."
+    ]
+   },
+   "va": {
+    "intro": "Número 6 d’EduSetmanari.",
+    "puntos": [
+     "Una consulta oberta: es podria usar WordPress Studio per a editar la web del centre en PortalEdu?",
+     "Talls intermitents en Aules i altres webs de la GVA.",
+     "L’INTEF publica el Marc de Competències Professionals Docents."
+    ]
+   }
+  },
+  "cv_tic": {
+   "es": {
+    "intro": "Número 6 de EduSetmanari.",
+    "puntos": [
+     "El INTEF publica el Marco de Competencias Profesionales Docentes.",
+     "Cortes intermitentes en Aules y otras webs de la GVA el 14 y el 15 de diciembre.",
+     "Nuevos equipos ORPD para las aulas de informática y pruebas de contexto."
+    ]
+   },
+   "va": {
+    "intro": "Número 6 d’EduSetmanari.",
+    "puntos": [
+     "L’INTEF publica el Marc de Competències Professionals Docents.",
+     "Talls intermitents en Aules i altres webs de la GVA el 14 i el 15 de desembre.",
+     "Nous equips ORPD per a les aules d’informàtica i proves de context."
+    ]
+   }
+  },
+  "robotica_infantil_y_primaria_cv": {
+   "es": {
+    "intro": "Desde esta semana, EduSetmanari recoge también las conversaciones de este grupo. En este número:",
+    "puntos": [
+     "Cómo empezar en 1.º de primaria: actividades desenchufadas, aplicaciones como Code.org o ScratchJr y robots de suelo tipo Bee-Bot.",
+     "Recursos compartidos en el grupo: Código Escuela 4.0 de EducaMadrid, RoboBlocks, Enginyeria per aprenents de PenyaLab y la guía de micro:bit de Mar Monfort (Letcraft Educación).",
+     "Un seminario web gratuito sobre robótica educativa."
+    ]
+   },
+   "va": {
+    "intro": "Des d’esta setmana, EduSetmanari recull també les converses d’este grup. En este número:",
+    "puntos": [
+     "Com començar en 1r de primària: activitats desendollades, aplicacions com Code.org o ScratchJr i robots de terra tipus Bee-Bot.",
+     "Recursos compartits en el grup: Código Escuela 4.0 d’EducaMadrid, RoboBlocks, Enginyeria per aprenents de PenyaLab i la guia de micro:bit de Mar Monfort (Letcraft Educación).",
+     "Un seminari web gratuït sobre robòtica educativa."
+    ]
+   }
+  },
+  "robotica_secundaria_cv": {
+   "es": {
+    "intro": "Desde esta semana, EduSetmanari recoge también las conversaciones de este grupo. En este número:",
+    "puntos": [
+     "Bloops Blocks, de Repta Webs: un juego gratuito de programación por bloques y la pregunta abierta sobre licencias y datos del alumnado.",
+     "ZowiDesktop, de Eduardo Millán: aplicación libre (GPL-3.0) para controlar y programar el robot Zowi.",
+     "Recursos para empezar con robótica en primaria, compartidos en el grupo hermano de infantil y primaria."
+    ]
+   },
+   "va": {
+    "intro": "Des d’esta setmana, EduSetmanari recull també les converses d’este grup. En este número:",
+    "puntos": [
+     "Bloops Blocks, de Repta Webs: un joc gratuït de programació per blocs i la pregunta oberta sobre llicències i dades de l’alumnat.",
+     "ZowiDesktop, d’Eduardo Millán: aplicació lliure (GPL-3.0) per a controlar i programar el robot Zowi.",
+     "Recursos per a començar amb robòtica en primària, compartits en el grup germà d’infantil i primària."
+    ]
+   }
+  }
+ }
+}
