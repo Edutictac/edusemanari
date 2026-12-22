@@ -15,8 +15,14 @@
   {{ with .Params.imagen }}<meta property="og:image" content="{{ .src | absURL }}">{{ with .alt }}
   <meta property="og:image:alt" content="{{ . }}">{{ end }}{{ end }}
   <meta name="color-scheme" content="light dark">
+  {{- /* SEO: la URL neta és la canònica (el selector d'idioma afegeix ?lang=). Google no admet
+       «ca-ES-valencia» a hreflang: el valencià s'hi declara com a «ca». */}}
+  <link rel="canonical" href="{{ .Permalink }}">
   {{- range .AllTranslations }}
-  <link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">
+  <link rel="alternate" hreflang="{{ cond (eq .Language.Lang "va") "ca" "es" }}" href="{{ .Permalink }}">
+  {{- if eq .Language.Lang "es" }}
+  <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+  {{- end }}
   {{- end }}
   {{- with site.Home.OutputFormats.Get "rss" }}
   <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}">
