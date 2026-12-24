@@ -1,0 +1,6 @@
+[Unit]
+Description=Aviso de fallo del borrador semanal de EduSetmanari
+
+[Service]
+Type=oneshot
+ExecStart=%h/bin/telegram-notify "⚠️ EduSetmanari: el borrador semanal ha fallado o no ha terminado a tiempo. Revisa: journalctl --user -u edusemanari-draft.service"

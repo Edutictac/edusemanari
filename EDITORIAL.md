@@ -105,7 +105,7 @@
 
 ## Estado de implementación
 
-La recogida y exportación están implementadas. Faltan los módulos de
-selección, verificación, redacción, traducción, escritura del borrador del
-número y publicación de avisos. La web (maqueta, secciones y script de
+La recogida, la exportación y los avisos están implementados. La selección,
+redacción en los dos idiomas y revisión independiente están en pruebas con
+`semanario/redaccion.py` (primera prueba: número 7), siempre en borrador. La web (maqueta, secciones y script de
 publicación) está preparada. No hay publicación automática activa.

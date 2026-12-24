@@ -8,6 +8,7 @@ Semanario bilingüe (castellano y valenciano) a partir de comunidades docentes d
 - `web/`: web Hugo. Contenido en `web/content/`, plantillas en `web/layouts/`, estilos en `web/assets/css/`.
 - `scripts/publish-pages.sh`: publica la web en EduTicTac Pages (rama `pages` del remoto Forgejo `edutictac`) y avisa en los grupos participantes.
 - `scripts/draft-week.sh` y `systemd/edusemanari-draft.{service,timer}`: preparan el borrador semanal (exportación privada y vista previa en la tailnet) los domingos a las 08:30. `systemd/edusemanari-preview.service` sirve la vista previa en el puerto 8123.
+- `semanario/redaccion.py`, `scripts/redactar.sh` y `prompts/`: redactan el número con Claude y lo hacen revisar por otra sesión. Las sesiones trabajan en `~/.local/state/edusetmanari/AAAA-MM-DD/`, sin terminal ni acceso a los repositorios; el programa valida el resultado y lo copia al repo con `draft: true`. No hace commit, no publica, no avisa a los grupos ni aplica los hallazgos de la revisión. Se ejecuta con el agente `edusetmanari` de `agents-debiandesktop`, sin horario.
 - `semanario/announce.py`: envía el aviso de una edición publicada a `announce_groups` (`@edutictac`, `@portaledu`, `@aules`, `@comunitat_lliurex`, `@cv_tic`, `@robotica_infantil_y_primaria_cv` y `@robotica_secundaria_cv`). Los dos grupos de robótica reciben el aviso en castellano (`announce_languages`) y su propio perfil en `avisos.json`; el resto, en valenciano.
 - `systemd/edusemanari-collector.service`: unidad de usuario enlazada con `systemctl --user link`.
 
@@ -19,6 +20,7 @@ Semanario bilingüe (castellano y valenciano) a partir de comunidades docentes d
 - Compilación: `hugo --source web --minify`.
 - Índice del buscador: `npx --yes pagefind@1.6.0 --site web/public` (tras compilar en `web/public`).
 - Aviso sin enviar: `.venv/bin/python -m semanario.announce --config config.json --week AAAA-MM-DD --dry-run`.
+- Comprobar si se puede redactar, sin llamar a Claude: `scripts/redactar.sh --dry-run`.
 - Borrador sin avisar: `scripts/draft-week.sh --no-notify`.
 
 ## Reglas

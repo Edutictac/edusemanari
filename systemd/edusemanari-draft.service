@@ -2,8 +2,10 @@
 Description=Prepara y presenta el borrador semanal de EduSetmanari
 After=network-online.target edusemanari-preview.service
 Wants=network-online.target
+OnFailure=edusemanari-draft-failure.service
 
 [Service]
 Type=oneshot
+TimeoutStartSec=20min
 WorkingDirectory=%h/github/Edutictac/edusemanari
 ExecStart=%h/github/Edutictac/edusemanari/scripts/draft-week.sh
